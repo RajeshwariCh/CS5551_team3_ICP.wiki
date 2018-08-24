@@ -1,1 +1,2 @@
+Command line interface for pushing and pulling our code from repository. I am using this , I dont have 64bit OS for using git desktop version. 
 ![](https://github.com/RajeshwariCh/CS5551_team3_ICP/blob/master/git%20bash.png)
